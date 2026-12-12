@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*.spec.bak
+
+# PyInstaller 产物
+build/
+dist/
+dist_v*/
+*.manifest
+
+# 运行期数据（绝不进仓库）
+data/
+media.db
+media.db-*
+thumbs/
+strips/
+backup/
+reports/
+app.log
+portable.txt
+
+# 素材与 ffmpeg（体积大 / GPL 单独分发）
+素材/
+ffmpeg.exe
+ffmpeg/
+
+# 编辑器 / 系统
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+*.lnk

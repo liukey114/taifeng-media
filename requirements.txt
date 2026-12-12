@@ -1,0 +1,2 @@
+# 运行依赖（Tkinter 随 Python 自带；ffmpeg 需单独下载放到 exe 同目录）
+Pillow>=10.0
